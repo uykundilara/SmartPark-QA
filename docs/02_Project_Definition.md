@@ -46,3 +46,13 @@ Parking occupancy and reservations will be simulated.
 - Usability
 - Accessibility
 - Maintainability
+
+## Stakeholders
+
+| Stakeholder | Responsibility |
+|---|---|
+| Driver | Search and reserve parking spaces. |
+| Parking Manager | Manage parking capacity and availability. |
+| QA Engineer | Execute tests and report defects. |
+| Software Developer | Fix software defects. |
+| University Administration | Analyze parking utilization. |
