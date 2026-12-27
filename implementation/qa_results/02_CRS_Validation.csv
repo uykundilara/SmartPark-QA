@@ -1,0 +1,6 @@
+"table_name","geometry_column","srid","geometry_type"
+"buildings","geom",4326,"MULTIPOLYGON"
+"bus_stops","geom",4326,"POINT"
+"campus_boundary","geom",4326,"MULTIPOLYGON"
+"parking_lots","geom",4326,"MULTIPOLYGON"
+"parking_spaces","geom",4326,"POINT"

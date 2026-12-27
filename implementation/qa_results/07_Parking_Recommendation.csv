@@ -1,0 +1,6 @@
+"lot_id","lot_name","capacity","available_spaces","walk_distance_m","drive_distance_m","recommendation_score"
+19,"Parking Lot 19","29","13","2.30","405.96","69.55"
+12,"Parking Lot 12","23","13","77.22","277.43","65.11"
+20,"Parking Lot 20","79","34","272.59","105.57","54.61"
+31,"Parking Lot 31","12","5","420.34","61.25","52.12"
+22,"Parking Lot 22","96","36","123.36","479.19","51.31"
