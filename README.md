@@ -120,3 +120,30 @@ Under Development
 - Pytest:
   https://docs.pytest.org/
 
+
+## Live WebGIS Application
+
+**Live Demo:** https://smartpark-qa.onrender.com
+
+### Features
+
+- Dynamic parking occupancy simulation
+- Smart parking recommendation algorithm
+- Interactive parking map
+- GPS-based vehicle location
+- Google Maps driving directions
+- Cloud PostgreSQL/PostGIS database
+- Automatic parking status updates
+
+### Pilot Study
+
+Hacettepe University, Beytepe Campus
+
+- 229 buildings
+- 39 parking lots
+- 2497 parking space records
+- 2180 visualized parking spaces
+
+Parking occupancy is simulated rather than collected from physical sensors.
+The free hosting service may require a short startup delay.
+
